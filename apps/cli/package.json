@@ -1,0 +1,13 @@
+{
+  "name": "@anvilguard/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "anvilguard": "./src/index.ts"
+  },
+  "dependencies": {
+    "@anvilguard/detector": "workspace:*",
+    "@anvilguard/json-repair": "workspace:*"
+  }
+}
